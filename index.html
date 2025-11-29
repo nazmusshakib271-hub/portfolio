@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tasty Bites | Delicious Food, Fresh Everyday</title>
+  <style>
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Poppins", Arial, sans-serif;
+      background-color: #fffaf6;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 60px;
+      background-color: #fff;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo h1 {
+      font-size: 36px;
+      color: #e85a4f;
+      font-weight: 700;
+    }
+
+    .logo p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+    }
+
+    nav a {
+      font-size: 18px;
+      color: #333;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #e85a4f;
+    }
+
+    
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092') center/cover no-repeat;
+      color: white;
+    }
+
+    .hero h2 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    
+    .menu-section {
+      max-width: 1000px;
+      margin: 60px auto;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: 1fr 300px;
+      gap: 40px;
+    }
+
+    .menu-content h2 {
+      font-size: 30px;
+      color: #e85a4f;
+      margin-bottom: 20px;
+    }
+
+    .menu-category {
+      margin-bottom: 30px;
+    }
+
+    .menu-category h3 {
+      font-size: 22px;
+      color: #333;
+      margin-bottom: 10px;
+      border-bottom: 2px solid #e85a4f;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .menu-category ul {
+      list-style: none;
+      margin-top: 8px;
+    }
+
+    .menu-category li {
+      font-size: 18px;
+      margin: 6px 0;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    
+    .about {
+      background-color: #fff;
+      padding: 40px 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      margin-top: 30px;
+    }
+
+    .about h3 {
+      font-size: 24px;
+      color: #e85a4f;
+      margin-bottom: 12px;
+    }
+
+
+    .sidebar {
+      background-color: #fff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      height: fit-content;
+    }
+
+    .sidebar img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .contact-info h3 {
+      color: #e85a4f;
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    .contact-info p {
+      font-size: 16px;
+      margin: 6px 0;
+    }
+
+    
+    .contact-form {
+      margin-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 10px 12px;
+      font-size: 16px;
+      border: 1.5px solid #ccc;
+      border-radius: 6px;
+      outline: none;
+      transition: border-color 0.3s;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      border-color: #e85a4f;
+    }
+
+    .contact-form button {
+      padding: 10px;
+      background-color: #e85a4f;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .contact-form button:hover {
+      background-color: #d94b42;
+    }
+
+    
+    footer {
+      background-color: #333;
+      color: #fff;
+      text-align: center;
+      padding: 20px 10px;
+      margin-top: 60px;
+      font-size: 15px;
+    }
+
+    @media (max-width: 850px) {
+      header {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .menu-section {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  
+  <header>
+    <div class="logo">
+      <h1>Tasty Bites</h1>
+      <p>Delicious Food, Fresh Everyday</p>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  
+  <section class="hero">
+    <h2>Welcome to Tasty Bites</h2>
+    <p>We serve the best quality dishes with fresh ingredients and authentic taste.</p>
+  </section>
+
+  
+  <section class="menu-section" id="menu">
+
+    <div class="menu-content">
+      <h2>Our Menu</h2>
+
+      <div class="menu-category">
+        <h3>Starters</h3>
+        <ul>
+          <li><span>Chicken Soup</span><span>150.00 BDT</span></li>
+          <li><span>French Fries</span><span>100.00 BDT</span></li>
+        </ul>
+      </div>
+
+      <div class="menu-category">
+        <h3>Main Course</h3>
+        <ul>
+          <li><span>Grilled Chicken</span><span>350.00 BDT</span></li>
+          <li><span>Beef Steak</span><span>500.00 BDT</span></li>
+        </ul>
+      </div>
+
+      <div class="menu-category">
+        <h3>Dessert</h3>
+        <ul>
+          <li><span>Cheesecake</span><span>300.00 BDT</span></li>
+          <li><span>Ice Cream</span><span>100.00 BDT</span></li>
+        </ul>
+      </div>
+
+      <div class="about" id="about">
+        <h3>About Us</h3>
+        <p>We are a family-owned restaurant with a long history of serving delicious food in the heart of the city. Our chefs use the freshest local ingredients to create dishes that will make you feel right at home.</p>
+      </div>
+    </div>
+
+    <div class="sidebar" id="contact">
+      <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2" alt="Restaurant" />
+      <div class="contact-info">
+        <h3>Contact Us</h3>
+        <p><strong>Phone:</strong> 01717205790</p>
+        <p><strong>Email:</strong> nazmusshakib271@gmail.com</p>
+        <p><strong>Address:</strong> Rajshahi,Natore,Abdulpur Bazar</p>
+      </div>
+
+      <form class="contact-form" onsubmit="alert('Message sent successfully!'); return false;">
+        <input type="text" placeholder="Name" required />
+        <input type="email" placeholder="Email" required />
+        <textarea rows="4" placeholder="Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Tasty Bites. All rights reserved.
+  </footer>
+</body>
+</html>
